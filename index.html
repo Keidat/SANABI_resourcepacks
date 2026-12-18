@@ -5,7 +5,7 @@
 @media(max-width:730px){svg{position:static;transform:none;width:100%;max-height:180px;margin:12px 0}article{padding:7%}header{font-size:11px}a{width:100%;text-align:center}body{font-size:15px}}
 </style>
 <main><header><b>SANABI</b><span>MINECRAFT JAVA 26.3</span></header>
-<article><div class="tag">RESOURCE PACK　/　1.0.0-rc8</div><h1>SANABI</h1><h2>사슬팔 리소스팩</h2>
+<article><div class="tag">RESOURCE PACK　/　1.0.0-rc9</div><h1>SANABI</h1><h2>사슬팔 리소스팩</h2>
 <svg viewBox="0 0 480 300" role="img" aria-label="주황색 띠와 청록색 표시등이 달린 기계팔과 사슬 집게">
 <defs><pattern id="links" y="-8" width="26" height="16" patternUnits="userSpaceOnUse"><rect x="2" y="3" width="18" height="10" rx="4" fill="none" stroke="#b7d9e7" stroke-width="4"/><path d="M14 8H30" stroke="#6a91ac" stroke-width="5"/></pattern></defs>
 <g transform="translate(16 148) rotate(-20 220 0)"><path fill="#091422" d="M8-44H170V-34H212V42H174V57H8Z"/>
@@ -23,10 +23,10 @@
 <p>서버를 끄고 plugins/SANABI/config.yml에서 아래 두 항목을 교체하세요. 기존 개인 설정은 그대로 두세요.</p>
 <code id="cfg"></code><span id="msg" role="status"></span></section>
 <section><b><strong>02</strong>게임에서 적용</b><p>서버를 다시 시작하고 접속할 때 리소스팩을 허용하세요. 기존 사슬팔은 /sanabi refresh로 갱신합니다. 첫 지급은 관리자 권한으로 /sanabi give를 사용하세요.</p></section>
-<footer><span>SHA-1　fe5fa32f9ad7a3f4f786339929f8dad515481649</span><span>PAPER 26.3　/　JAVA 25</span></footer></main>
+<footer><span>SHA-1　aea89cfe15a2cf2cc97691af39b73d8cbb3545e0</span><span>PAPER 26.3　/　JAVA 25</span></footer></main>
 <script>
 const cfg=document.querySelector('#cfg'),msg=document.querySelector('#msg'),btn=document.querySelector('#copy');
-cfg.textContent="pack-url: '"+document.querySelector('#pack').href+"'\npack-sha1: 'fe5fa32f9ad7a3f4f786339929f8dad515481649'";
+cfg.textContent="pack-url: '"+document.querySelector('#pack').href+"'\npack-sha1: 'aea89cfe15a2cf2cc97691af39b73d8cbb3545e0'";
 if(location.protocol!=='https:'){btn.hidden=true;btn.style.display='none';cfg.textContent='GitHub Pages에 게시한 뒤 HTTPS 주소에서 설정을 복사하세요.'}
 btn.onclick=async()=>{try{await navigator.clipboard.writeText(cfg.textContent);msg.textContent='서버 설정을 복사했습니다.'}catch{msg.textContent='위의 두 줄을 직접 복사하세요.'}}
 </script></html>
