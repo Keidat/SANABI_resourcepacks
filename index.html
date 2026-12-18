@@ -1,19 +1,21 @@
 <!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SANABI · 사슬팔 리소스팩</title>
+<title>SANABI · 사슬팔 플러그인 &amp; 리소스팩</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#0a111b;color:#edf5fb;font:16px/1.65 system-ui,sans-serif;word-break:keep-all}main{width:min(1010px,90%);margin:4vh auto}header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:15px}header,footer,.tag{font:600 13px/1.6 monospace;letter-spacing:.06em;color:#a7bdd2}header b:before{content:"///";color:#ff8249;letter-spacing:-1px;margin-right:12px}article{overflow:hidden;position:relative;background:radial-gradient(circle at 80% 50%,#193e50,transparent 53%),#111f30;margin:20px 0 36px;padding:5%;border:1px solid #324655;border-radius:18px}article:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#8fdbff09 1px,transparent 1px),linear-gradient(90deg,#8fdbff09 1px,transparent 1px);background-size:28px 28px;pointer-events:none}h1{font:1000 clamp(46px,8vw,90px)/1 system-ui;letter-spacing:-.065em;margin:15px 0 8px}h2{font-size:22px;margin:0 0 14px}.tag{color:#50ebdc}a,button{display:inline-block;font:inherit;font-weight:700;background:#50ebdc;border:0;border-radius:9px;color:#052327;padding:13px 20px;cursor:pointer;text-decoration:none}a:hover,button:hover{filter:brightness(1.12)}button{padding:9px 16px;background:#263b4c;color:white;font-size:14px;flex:none}img{position:absolute;right:1%;width:50%;top:50%;transform:translateY(-50%)}section{border-top:1px solid #293946;padding:18px 0}p{margin:0 0 15px;color:#b9cede}strong{color:#ff985d;margin-right:12px}code{display:block;background:#101d29;padding:15px;border-radius:9px;overflow-wrap:anywhere;color:#8eeceb;font:14px/1.7 monospace;white-space:pre-wrap}footer{margin:22px 0 38px;flex-wrap:wrap;overflow-wrap:anywhere}footer span{min-width:0}#msg{font-size:14px;color:#50ebdc}
 @media(max-width:730px){img{position:static;transform:none;width:100%;max-height:180px;margin:12px 0}article{padding:7%}header{font-size:11px}a{width:100%;text-align:center}body{font-size:15px}}
+.links{display:flex;gap:10px;flex-wrap:wrap;position:relative;width:50%}.links a{padding:12px 16px;text-align:center}#pack{background:#193349;color:#c2f9f6;border:1px solid #508280}img{pointer-events:none}@media(max-width:730px){.links{width:100%}}
 </style>
 <main><header><b>SANABI</b><span>MINECRAFT JAVA 26.3</span></header>
-<article><div class="tag">RESOURCE PACK　/　1.0.0-rc11</div><h1>SANABI</h1><h2>사슬팔 리소스팩</h2>
+<article><div class="tag">PAPER 26.3　/　JAVA 25　/　1.0.0-rc12</div><h1>SANABI</h1><h2>사슬팔 플러그인 &amp; 리소스팩</h2>
 <img src="arm.png" alt="사슬팔과 세 갈래 집게 3D 모델" style="object-fit:contain">
 
-<a id="pack" href="sanabi-resourcepack.zip" download>리소스팩 다운로드　↓</a></article>
+<div class="links"><a id="jar" href="sanabi-1.0.0-rc12.jar" download>플러그인 JAR ↓</a><a id="pack" href="sanabi-resourcepack.zip" download>리소스팩 ZIP ↓</a></div></article>
 <h2>설치 방법</h2>
-<section><div class="row"><b><strong>01</strong>서버 설정</b><button id="copy">설정 복사</button></div>
-<p>서버를 끄고 plugins/SANABI/config.yml에서 아래 두 항목을 교체하세요. 기존 개인 설정은 그대로 두세요.</p>
+<section><b><strong>01</strong>플러그인 설치</b><p>서버를 끄고 다운로드한 JAR을 plugins 폴더에 넣으세요. 이전 SANABI JAR은 꺼내고 설정 폴더는 유지하세요.</p></section>
+<section><div class="row"><b><strong>02</strong>리소스팩 설정</b><button id="copy">설정 복사</button></div>
+<p>현재 버전에는 이 페이지의 팩 주소가 기본으로 설정되어 있습니다. 필요한 경우에만 plugins/SANABI/config.yml에서 아래 두 항목을 교체하세요.</p>
 <code id="cfg"></code><span id="msg" role="status"></span></section>
-<section><b><strong>02</strong>게임에서 적용</b><p>서버를 다시 시작하고 접속할 때 리소스팩을 허용하세요. 기존 사슬팔은 /sanabi refresh로 갱신합니다. 첫 지급은 관리자 권한으로 /sanabi give를 사용하세요.</p></section>
+<section><b><strong>03</strong>게임에서 적용</b><p>서버를 다시 시작하고 접속할 때 리소스팩을 허용하세요. 기존 사슬팔은 /sanabi refresh로 갱신합니다. 첫 지급은 관리자 권한으로 /sanabi give를 사용하세요.</p></section>
 <footer><span>SHA-1　86be04ed3955d766810eb6a4a444b4cba56b2fa7</span><span>PAPER 26.3　/　JAVA 25</span></footer></main>
 <script>
 const cfg=document.querySelector('#cfg'),msg=document.querySelector('#msg'),btn=document.querySelector('#copy');
