@@ -1,1 +1,32 @@
-<meta charset=utf-8><title>SANABI</title><h1>SANABI 1.0.0-rc7</h1><a href="sanabi-resourcepack.zip">Resource pack</a><p>SHA-1 fe5fa32f9ad7a3f4f786339929f8dad515481649</p>
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SANABI · 사슬팔 리소스팩</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0a111b;color:#edf5fb;font:16px/1.65 system-ui,sans-serif;word-break:keep-all}main{width:min(1010px,90%);margin:4vh auto}header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:15px}header,footer,.tag{font:600 13px/1.6 monospace;letter-spacing:.06em;color:#a7bdd2}header b:before{content:"///";color:#ff8249;letter-spacing:-1px;margin-right:12px}article{overflow:hidden;position:relative;background:radial-gradient(circle at 80% 50%,#193e50,transparent 53%),#111f30;margin:20px 0 36px;padding:5%;border:1px solid #324655;border-radius:18px}article:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#8fdbff09 1px,transparent 1px),linear-gradient(90deg,#8fdbff09 1px,transparent 1px);background-size:28px 28px;pointer-events:none}h1{font:1000 clamp(46px,8vw,90px)/1 system-ui;letter-spacing:-.065em;margin:15px 0 8px}h2{font-size:22px;margin:0 0 14px}.tag{color:#67eced}a,button{display:inline-block;font:inherit;font-weight:700;background:#68efee;border:0;border-radius:9px;color:#052327;padding:13px 20px;cursor:pointer;text-decoration:none}a:hover,button:hover{filter:brightness(1.12)}button{padding:9px 16px;background:#263b4c;color:white;font-size:14px;flex:none}svg{position:absolute;right:1%;width:50%;top:50%;transform:translateY(-50%)}section{border-top:1px solid #293946;padding:18px 0}p{margin:0 0 15px;color:#b9cede}strong{color:#ff985d;margin-right:12px}code{display:block;background:#101d29;padding:15px;border-radius:9px;overflow-wrap:anywhere;color:#8eeceb;font:14px/1.7 monospace;white-space:pre-wrap}footer{margin:22px 0 38px;flex-wrap:wrap;overflow-wrap:anywhere}footer span{min-width:0}#msg{font-size:14px;color:#68efee}
+@media(max-width:730px){svg{position:static;transform:none;width:100%;max-height:180px;margin:12px 0}article{padding:7%}header{font-size:11px}a{width:100%;text-align:center}body{font-size:15px}}
+</style>
+<main><header><b>SANABI</b><span>MINECRAFT JAVA 26.3</span></header>
+<article><div class="tag">RESOURCE PACK　/　1.0.0-rc8</div><h1>SANABI</h1><h2>사슬팔 리소스팩</h2>
+<svg viewBox="0 0 480 300" role="img" aria-label="주황색 띠와 청록색 표시등이 달린 기계팔과 사슬 집게">
+<defs><pattern id="links" y="-8" width="26" height="16" patternUnits="userSpaceOnUse"><rect x="2" y="3" width="18" height="10" rx="4" fill="none" stroke="#b7d9e7" stroke-width="4"/><path d="M14 8H30" stroke="#6a91ac" stroke-width="5"/></pattern></defs>
+<g transform="translate(16 148) rotate(-20 220 0)"><path fill="#091422" d="M8-44H170V-34H212V42H174V57H8Z"/>
+<path fill="#5483a4" d="M0-43L22-64H169L149-43Z"/><path fill="#335473" d="M0-43H154V49H0Z"/>
+<path stroke="#162a40" stroke-width="6" d="M52-43V48M96-43V48M140-43V48"/>
+<path stroke="#69fafa" stroke-width="9" d="M24 3H44M63 3H87M107 3H130"/>
+<path fill="#fb7f41" d="M5-48H19V53H5ZM146-48H164V53H146Z"/><path fill="#ffc191" d="M5-48L25-68H39L19-48ZM146-48L166-68H184L164-48Z"/>
+<path fill="#82b9cf" d="M164-48L184-68V33L164 53Z"/><path fill="#264b66" d="M171-33H203V35H171Z"/>
+<rect x="201" y="-8" width="146" height="16" fill="url(#links)" style="transform:translateY(0)"/>
+<g id="jaw"><path fill="#96bfd1" d="M351-17V-43H384V-58H441V-36H423V-23H409V-39H391V-17Z"/><path fill="#e4f4fa" d="M384-58H441V-48H384Z"/><path fill="#ff8044" d="M346-36H374V-12H346Z"/></g>
+<use href="#jaw" transform="scale(1 -1)"/><rect x="333" y="-22" width="50" height="44" rx="5" fill="#192c41" stroke="#628ba1" stroke-width="5"/><rect x="348" y="-9" width="20" height="18" fill="#62f4ef"/></g></svg>
+<a id="pack" href="sanabi-resourcepack.zip" download>리소스팩 다운로드　↓</a></article>
+<h2>설치 방법</h2>
+<section><div class="row"><b><strong>01</strong>서버 설정</b><button id="copy">설정 복사</button></div>
+<p>서버를 끄고 plugins/SANABI/config.yml에서 아래 두 항목을 교체하세요. 기존 개인 설정은 그대로 두세요.</p>
+<code id="cfg"></code><span id="msg" role="status"></span></section>
+<section><b><strong>02</strong>게임에서 적용</b><p>서버를 다시 시작하고 접속할 때 리소스팩을 허용하세요. 기존 사슬팔은 /sanabi refresh로 갱신합니다. 첫 지급은 관리자 권한으로 /sanabi give를 사용하세요.</p></section>
+<footer><span>SHA-1　fe5fa32f9ad7a3f4f786339929f8dad515481649</span><span>PAPER 26.3　/　JAVA 25</span></footer></main>
+<script>
+const cfg=document.querySelector('#cfg'),msg=document.querySelector('#msg'),btn=document.querySelector('#copy');
+cfg.textContent="pack-url: '"+document.querySelector('#pack').href+"'\npack-sha1: 'fe5fa32f9ad7a3f4f786339929f8dad515481649'";
+if(location.protocol!=='https:'){btn.hidden=true;btn.style.display='none';cfg.textContent='GitHub Pages에 게시한 뒤 HTTPS 주소에서 설정을 복사하세요.'}
+btn.onclick=async()=>{try{await navigator.clipboard.writeText(cfg.textContent);msg.textContent='서버 설정을 복사했습니다.'}catch{msg.textContent='위의 두 줄을 직접 복사하세요.'}}
+</script></html>
